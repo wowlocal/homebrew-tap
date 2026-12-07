@@ -1,6 +1,6 @@
 cask "waypoint" do
-  version "1.2.5"
-  sha256 "468ff93333fdf33397109b73600771574d83ac79abd1d441b0c9ba2c8d173517"
+  version "1.2.6"
+  sha256 "3c2fe6c1cda8387b491f53796351148f63f5a7c804711b570b9a5a3b238d5c92"
 
   url "https://github.com/wowlocal/waypoint-launcher/releases/download/v#{version}/Waypoint-#{version}.dmg"
   name "Waypoint"
